@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>AeroPhys — Glass Cockpit</title>
+<meta name="theme-color" content="#090D16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app-root">
+
+  <header class="hud" id="hud">
+    <div class="hud-left">
+      <div class="hud-cell">
+        <span class="hud-label">SCORE</span>
+        <span class="hud-value mono" id="hudScore">0000</span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">RANK</span>
+        <span class="hud-value" id="hudRank">Курсант</span>
+      </div>
+      <div class="hud-cell engine">
+        <span class="hud-label">ENGINE</span>
+        <span class="hud-value mono" id="hudEngine">
+          <span class="led"></span>
+          <span id="hudEngineText">ONLINE</span>
+        </span>
+      </div>
+    </div>
+    <button class="hud-btn" id="backBtn" hidden>← MENU</button>
+  </header>
+
+  <main id="screen"></main>
+
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
